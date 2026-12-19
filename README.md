@@ -1,12 +1,13 @@
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile.png">
-  <img width="100%" src="./assets/profile.gif" alt="Mriganka Dey (@velgardey). Falling blocks reveal three things I build — games, generative art and Linux tools.">
-</picture>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile.png"><img width="100%" src="./assets/profile.gif" alt="Mriganka Dey (@velgardey) — Chaosys, Yok, Linux Share and Game Suite"></picture>
 
 <p align="center">
-  <a href="https://github.com/velgardey/chess-rogue"><img width="32%" src="./assets/chess-rogue.png" alt="Chess Rogue — chess with randomized piece roles"></a>
-  <a href="https://github.com/velgardey/fractal-tree"><img width="32%" src="./assets/fractal-tree.png" alt="Fractal Tree — generative art with JavaScript and Canvas"></a>
-  <a href="https://github.com/velgardey/linux-share"><img width="32%" src="./assets/linux-share.png" alt="Linux Share — a file sharing tool in Rust"></a>
+  <a href="https://github.com/velgardey/chaosys"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/chaosys.png"><img width="49%" src="./assets/chaosys.gif" alt="Chaosys — test failures and recovery in Rust"></picture></a>
+  <a href="https://github.com/velgardey/yok"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/yok.png"><img width="49%" src="./assets/yok.gif" alt="Yok — deploy web apps from Git"></picture></a>
 </p>
 
-[![Fly my portfolio — pilot a ship and shoot planets to explore projects and contact me](./assets/launch.png)](https://velgardey.github.io/)
+<p align="center">
+  <a href="https://github.com/velgardey/linux-share"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/linux-share.png"><img width="49%" src="./assets/linux-share.gif" alt="Linux Share — transfer files in Rust"></picture></a>
+  <a href="./GAMES.md"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/games.png"><img width="49%" src="./assets/games.gif" alt="Game Suite — play Chess Rogue, Hangman and Tic-Tac-Toe"></picture></a>
+</p>
+
+<a href="https://velgardey.github.io/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/launch.png"><img width="100%" src="./assets/launch.gif" alt="Fly my portfolio — explore projects and contact me"></picture></a>
